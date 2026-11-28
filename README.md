@@ -1,6 +1,6 @@
 # PokeDex
 
-Live site: https://pokedex.aprameyak.workers.dev
+Live site: https://pokedex.aprameyakannan.com
 
 A small Pokédex that runs on Cloudflare Workers. Search Pokémon by name or number, browse the full list, and build trainer teams of up to six.
 
