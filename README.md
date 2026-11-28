@@ -32,5 +32,3 @@ npm install
 npx wrangler d1 execute pokedex-db --local --file migrations/0001_init.sql
 npx wrangler dev
 ```
-
-Deploy with `npx wrangler deploy`.
